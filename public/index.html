@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UltraDownloader — Download videos, audio &amp; files</title>
+  <meta name="description" content="UltraDownloader: paste a link and download video, audio or files from 30+ platforms.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="logo">⬇</span> UltraDownloader</div>
+    <nav class="nav">
+      <a href="#platforms">Platforms</a>
+      <a href="#historySection">History</a>
+    </nav>
+    <div class="status" id="serverStatus"><span class="dot"></span> Connecting…</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="badge">Free · Fast · No ads</div>
+      <h1>Download anything.<br><span class="grad">From 30+ platforms.</span></h1>
+      <p class="sub">Paste a link and get video, audio or files — with live progress.</p>
+
+      <form id="downloadForm" class="url-box" autocomplete="off">
+        <span class="link-icon">🔗</span>
+        <input type="url" id="urlInput" placeholder="Paste a link — YouTube, Instagram, TikTok, SoundCloud…" required>
+        <button type="submit" class="btn-primary" id="downloadBtn">Download</button>
+      </form>
+
+      <div class="detected" id="detected"></div>
+
+      <div class="quick">
+        <span class="quick-label">Try:</span>
+        <button class="quick-link" data-url="https://www.youtube.com/watch?v=dQw4w9WgXcQ">YouTube</button>
+        <button class="quick-link" data-url="https://www.instagram.com/reel/C8xQ0Z0u1bA/">Instagram</button>
+        <button class="quick-link" data-url="https://www.tiktok.com/@khaby.lame/video/7123456789">TikTok</button>
+        <button class="quick-link" data-url="https://soundcloud.com/adele/set-fire-to-the-rain">SoundCloud</button>
+      </div>
+    </section>
+
+    <section class="jobs" id="jobsSection">
+      <h2>Downloads</h2>
+      <div id="jobList" class="job-list">
+        <p class="empty">No downloads yet. Paste a link above to start.</p>
+      </div>
+    </section>
+
+    <section class="platforms" id="platforms">
+      <h2>Supported platforms</h2>
+      <p class="section-sub">UltraDownloader recognises links from all of these services.</p>
+      <div id="platformGrid" class="platform-grid"></div>
+    </section>
+
+    <section class="history" id="historySection">
+      <h2>History</h2>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>UltraDownloader</span>
+    <span class="muted">Node.js · Express · yt-dlp</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
