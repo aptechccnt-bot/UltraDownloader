@@ -1,12 +1,12 @@
 # UltraDownloader
 
-Download videos, audio and files from **30+ platforms** with a clean, fast web interface.
+Download videos, audio and files from **20+ platforms** with a clean, fast web interface.
 
 ![UltraDownloader](public/favicon.svg)
 
 ## Features
 
-- 🎬 **30+ supported platforms** — YouTube, Vimeo, Dailymotion, Twitch, Rumble, Odysee, Facebook, Instagram, TikTok, X/Twitter, Pinterest, Snapchat, LinkedIn, Reddit, Telegram, WhatsApp, SoundCloud, Bandcamp, Audiomack, and any direct file link.
+- 🎬 **20+ supported platforms** — YouTube, Vimeo, Dailymotion, Twitch, Rumble, Odysee, Facebook, Instagram, TikTok, X/Twitter, Pinterest, Snapchat, LinkedIn, Reddit, Telegram, WhatsApp, SoundCloud, Bandcamp, Audiomack, and any direct file link.
 - ⚡ **Live progress** — real-time percentage, speed, ETA and downloaded size.
 - 📁 **Direct link downloads** — MP4, MP3, PDF, ZIP, images and more, streamed straight to disk.
 - 🧰 **yt-dlp support** — video/social/audio platforms are downloaded through `yt-dlp` when it is installed on the server.
@@ -82,7 +82,7 @@ curl -X POST http://localhost:3000/api/download \
 UltraDownloader/
 ├── server.js            # Express server + API
 ├── lib/
-│   ├── platforms.js     # Platform detection (30+ platforms)
+│   ├── platforms.js     # Platform detection (20+ platforms)
 │   ├── downloader.js    # Direct + yt-dlp download engine
 │   └── store.js         # Job store + persistent history
 ├── public/              # Web UI
@@ -111,7 +111,3 @@ npm test
 ```bash
 PORT=8080 npm start
 ```
-
-## License
-
-MIT
