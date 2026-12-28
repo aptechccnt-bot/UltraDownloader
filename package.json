@@ -1,0 +1,26 @@
+{
+  "name": "ultradownloader",
+  "version": "1.0.0",
+  "description": "UltraDownloader — download videos, audio and files from 30+ platforms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "downloader",
+    "youtube",
+    "video",
+    "audio",
+    "media",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
